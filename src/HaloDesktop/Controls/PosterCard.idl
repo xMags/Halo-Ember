@@ -9,6 +9,7 @@ namespace HaloDesktop
         String Poster;
         String KindLabel;
         Boolean ShowKindBadge;
+        Double CardWidth { get; };
         event Microsoft.UI.Xaml.RoutedEventHandler Click;
     }
 }
